@@ -6,7 +6,13 @@ Official Homebrew Cask Tap for [PulseBar](https://github.com/ronin-h21/PulseBar)
 
 ```bash
 brew tap ronin-h21/tap
-brew install --cask --no-quarantine pulsebar
+brew install --cask pulsebar
+```
+
+If `/Applications/PulseBar.app` was previously installed manually, overwrite it in place with `--force`:
+
+```bash
+brew install --cask --force pulsebar
 ```
 
 ## Upgrade

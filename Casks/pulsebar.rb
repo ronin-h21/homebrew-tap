@@ -12,6 +12,8 @@ cask "pulsebar" do
 
   app "PulseBar.app"
 
+  uninstall quit: "com.pulsebar.app"
+
   postflight do
     system_command "/usr/bin/xattr",
                    args: ["-cr", "#{appdir}/PulseBar.app"],
