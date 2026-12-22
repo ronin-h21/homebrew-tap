@@ -7,17 +7,15 @@ cask "pulsebar" do
   desc "Ultra-lightweight (~15MB) native macOS Liquid Glass menu bar monitor, switches, battery limiter & icon manager"
   homepage "https://github.com/ronin-h21/PulseBar"
 
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
   depends_on arch: :arm64
 
   app "PulseBar.app"
 
   uninstall quit: "com.pulsebar.app"
 
-  postflight do
-    system_command "/usr/bin/xattr",
-                   args: ["-cr", "#{appdir}/PulseBar.app"],
-                   sudo: false
+  postflight_steps do
+    run "/usr/bin/xattr", args: ["-cr", "{{appdir}}/PulseBar.app"]
   end
 
   zap trash: [
