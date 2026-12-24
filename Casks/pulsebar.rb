@@ -1,6 +1,6 @@
 cask "pulsebar" do
-  version "2.5.0"
-  sha256 "84e380d81ef86cbee5fffa0c85b0ae9c5f36b8987cf5137bff81e48f27ea68c9"
+  version "2.6.0"
+  sha256 "155a0d685488644a4bb497fa5a4f23110e80a20bd80a18199575f7ac6de42561"
 
   url "https://github.com/ronin-h21/PulseBar/releases/download/v#{version}/PulseBar-#{version}-arm64.zip"
   name "PulseBar"
